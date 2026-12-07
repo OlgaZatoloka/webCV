@@ -1,0 +1,22 @@
+{
+ "name": "Olga Zatoloka – Lebenslauf",
+ "short_name": "Lebenslauf",
+ "lang": "de",
+ "start_url": "cv-03-de.html",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#556b2f",
+ "icons": [
+  {
+   "src": "icons/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/oz-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
