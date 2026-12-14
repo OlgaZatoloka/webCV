@@ -126,5 +126,6 @@
         .unstyle {
             list-style: none;
         }
-/* 14.12.2026 её «булеты замените чем-то нормальным»: сплошная точка в цвет заголовков */
-ul li::marker { color: darkolivegreen; font-size: 0.9em; }
+/* 14.12.2026 её 12:07 «берем уголок жирный зеленый» (вариант 3) */
+ul:not(.unstyle) > li { list-style: none; }
+ul:not(.unstyle) > li::before { content: "\203A"; display: inline-block; width: 0.8em; margin-left: -0.8em; color: darkolivegreen; font-weight: 800; transform: scale(1.45); transform-origin: 30% 62%; }
