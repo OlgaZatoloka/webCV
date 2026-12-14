@@ -68,7 +68,7 @@
 
         ul {
             margin: 0 0 32px 17px;
-            list-style-type: circle;
+            list-style-type: disc;
         }
 
         #objective {
@@ -126,3 +126,5 @@
         .unstyle {
             list-style: none;
         }
+/* 14.12.2026 её «булеты замените чем-то нормальным»: сплошная точка в цвет заголовков */
+ul li::marker { color: darkolivegreen; font-size: 0.9em; }
