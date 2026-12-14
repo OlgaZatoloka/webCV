@@ -46,17 +46,17 @@
         @media print { .share-tools, details.qr { display: none !important; } }
         /* Handy (её 07.12 21:03, штаб 21:04): nur Bildschirm ≤700 px; Druck/PDF unverändert */
         @media screen and (max-width: 700px) {
-            body.cv-03 { font-size: 16px; line-height: 1.5; }
+            body.cv-03 { font-size: 18px; line-height: 1.55; }
             body.cv-03 #page-wrap { width: auto; margin: 18px 18px 48px; }
             body.cv-03 #pic { width: 86px; margin: 2px 0 8px 14px; }
             body.cv-03 h1 { font-size: 30px; line-height: 36px; letter-spacing: -1px; }
             body.cv-03 #contact-info p, body.cv-03 a { overflow-wrap: anywhere; word-break: break-word; }
             body.cv-03 #objective { width: auto; float: none; margin: 18px 0 6px; }
-            body.cv-03 dt { float: none; width: auto; height: auto !important; text-align: left; border-right: 0; border-bottom: 1px solid #999; padding: 0 0 4px; margin: 22px 0 12px; font-size: 19px; }
+            body.cv-03 dt { float: none; width: auto; height: auto !important; text-align: left; border-right: 0; border-bottom: 1px solid #999; padding: 0 0 4px; margin: 22px 0 12px; font-size: 21px; }
             body.cv-03 dd { float: none; width: auto; }
             body.cv-03 dd.clear { display: none; }
-            body.cv-03 h2 { font-size: 17px; line-height: 1.4; }
-            body.cv-03 h2 span { font-size: 16px; line-height: 1.45; }
+            body.cv-03 h2 { font-size: 19px; line-height: 1.4; }
+            body.cv-03 h2 span { font-size: 18px; line-height: 1.45; }
             body.cv-03 ul { margin-left: 20px; }
             body.cv-03 li { margin-bottom: 6px; }
             body.cv-03 .badge { font-size: 16px; padding: 4px 8px; }
@@ -70,6 +70,8 @@
         }
         /* 14.12.2026 её 11:48: PDF — два полных листа крупным шрифтом (веб не обязан умещаться) */
         @media print { body.cv-03 dd, body.cv-03 dt { break-inside: avoid; } body.cv-03 dd.clear:has(+ dt.techoth) { break-before: page; } body.cv-03 { font-size: 16.5px; line-height: 25px; } body.cv-03 h2 { font-size: 18.5px; } body.cv-03 h2 span { font-size: 16.5px; } body.cv-03 li { margin-bottom: 4px; } body.cv-03 dd.clear { height: 18px; } }
+        /* 14.12.2026 её 12:01 «шрифт в вебе всё ещё мелкий»: компьютер 18px, телефон 18px; печать не трогаем */
+        @media screen and (min-width: 701px) { body.cv-03 { font-size: 18px; line-height: 27px; } body.cv-03 #page-wrap { width: 920px; } body.cv-03 #objective { width: 920px; } body.cv-03 dd { width: 700px; } body.cv-03 h2 { font-size: 20px; } body.cv-03 h2 span { font-size: 18px; line-height: 26px; } body.cv-03 dt { font-size: 20px; } body.cv-03 dt.proj { height: 413px; } body.cv-03 dt.techoth { height: 117px; } body.cv-03 dt.prexp { height: 400px; } body.cv-03 dt.edu { height: 183px; } }
     </style>
     <link rel="icon" href="icons/oz.svg" type="image/svg+xml">
     <link rel="icon" href="icons/oz-32.png" sizes="32x32">
