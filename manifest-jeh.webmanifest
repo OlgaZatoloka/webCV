@@ -1,0 +1,22 @@
+{
+ "name": "Olga Zatoloka – Lebenslauf (Beratung & Büro)",
+ "short_name": "Beratung",
+ "lang": "de",
+ "start_url": "cv-04-de.html",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#ef7d1a",
+ "icons": [
+  {
+   "src": "icons/apple-touch-icon-orange.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/oz-orange-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
