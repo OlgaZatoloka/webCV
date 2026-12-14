@@ -41,7 +41,7 @@
 </style>
 </head>
 <body>
-<p class="pdf-link"><a href="Olga_Zatoloka_Lebenslauf_Beratung_Buero.pdf">Lebenslauf als PDF herunterladen</a></p>
+<p class="pdf-link"><a href="Olga_Zatoloka_Lebenslauf_Beratung_Buero.pdf">Lebenslauf als PDF herunterladen</a><span id="oz-share2" hidden style="white-space:nowrap"> · <a href="#" onclick="navigator.share({title:document.title,url:'https://olgazatoloka.github.io/webCV/cv-05-de.html'}).catch(function(){});return false">Link teilen</a></span></p>
 <div class="head">
   <img src="images/o.zatoloka.jpg" alt="Olga Zatoloka">
   <div>
@@ -107,7 +107,7 @@
 
 <p class="foot">Neu-Ulm, Dezember 2026</p>
 <button id="oz-share" type="button" hidden style="position:fixed;right:16px;bottom:16px;z-index:9;padding:12px 18px;font:600 17px/1 system-ui,-apple-system,sans-serif;color:#fff;background:#ef7d1a;border:0;border-radius:24px;box-shadow:0 2px 8px rgba(0,0,0,.25)">Link teilen</button>
-<style>@media print{#oz-share{display:none!important}}</style>
-<script>(function(){var b=document.getElementById('oz-share');var app=window.navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(!app||!navigator.share)return;b.hidden=false;b.onclick=function(){navigator.share({title:document.title,url:'https://olgazatoloka.github.io/webCV/cv-05-de.html'}).catch(function(){});};})();</script>
+<style>@media print{#oz-share,#oz-share2{display:none!important}}</style>
+<script>(function(){var b=document.getElementById('oz-share');var app=window.navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(navigator.share&&('ontouchstart' in window||navigator.maxTouchPoints>0)){var t=document.getElementById('oz-share2');if(t)t.hidden=false;}if(!app||!navigator.share)return;b.hidden=false;b.onclick=function(){navigator.share({title:document.title,url:'https://olgazatoloka.github.io/webCV/cv-05-de.html'}).catch(function(){});};})();</script>
 </body>
 </html>
